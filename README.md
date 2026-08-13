@@ -9,8 +9,8 @@ Idiomas: Español (Nativo) | Inglés Técnico (Leyendo Documentación) | Alemán
 
 SISTEMAS EN DESARROLLO (KernID)
 Enciclopedia Militar: Módulo interactivo de balística, vehículos y armamento real.
-CyberSecurity Quiz: Sistema anti-trampas con bloqueo de inputs y sensores de fuga de pantalla.
-Global Dashboard: Base de datos de progreso y tabla de clasificación por países.
+CyberSecurity Quiz (pronto en desarrollo): Sistema anti-trampas con bloqueo de inputs y sensores de fuga de pantalla.
+Global Dashboard (pronto en desarrollo): Base de datos de progreso y tabla de clasificación por países.
 
 Disciplinas:
 Practicante de *Calistenia*. Entrenando para la Full Planche
