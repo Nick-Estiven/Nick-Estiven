@@ -8,9 +8,9 @@ Estrategia: Desarrollo de software remoto inicial con el objetivo definitivo de 
 Idiomas: Español (Nativo) | Inglés Técnico (Leyendo Documentación) | Alemán (En proceso / Nivel: 0-A1).
 
 SISTEMAS EN DESARROLLO (KernID)
-Enciclopedia Militar: Módulo interactivo de balística, vehículos y armamento real.
-CyberSecurity Quiz (pronto en desarrollo): Sistema anti-trampas con bloqueo de inputs y sensores de fuga de pantalla.
-Global Dashboard (pronto en desarrollo): Base de datos de progreso y tabla de clasificación por países.
+"Enciclopedia Militar": Módulo interactivo de balística, vehículos y armamento real.
+"CyberSecurity Quiz" (pronto en desarrollo): Sistema anti-trampas con bloqueo de inputs y sensores de fuga de pantalla.
+"Global Dashboard" (pronto en desarrollo): Base de datos de progreso y tabla de clasificación por países.
 
 Disciplinas:
 Practicante de *Calistenia*. Entrenando para la Full Planche
